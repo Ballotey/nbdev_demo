@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "nbdev_demo"
+  site-url: "https://Ballotey.github.io/nbdev_demo"
+  description: "Making a demo repository for nbdev"
+  repo-branch: main
+  repo-url: "https://github.com/Ballotey/nbdev_demo"
